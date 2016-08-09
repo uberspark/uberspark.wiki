@@ -36,6 +36,9 @@ soon!
 
 [UberSpark Release 1.0 ("cliff-jumper") ](http://hypcode.org/uberspark-1.0-(cliff-jumper).tar.gz)
 
+## Contact and Maintainer
+Amit Vasudevan (amitvasudevan@acm.org)
+
 ## Related Publications
 
 * UberSpark: Enforcing Verifiable Object Abstractions for Automated Compositional Security Analysis of a Hypervisor. Amit Vasudevan, Sagar Chaki, Petros Maniatis, Limin Jia, Anupam Datta. USENIX Security Symposium, 2016. [[pdf](http://hypcode.org/paper-uberspark-xmhf-USENIXSEC-2016.pdf)]
@@ -110,6 +113,6 @@ Follow the installation instructions for XMHF (available [here](http://xmhf.sour
     `modulenounzip /4th_gen_i5_i7_SINIT_75.BIN                 # Intel TXT AC SINIT module`
 
 
-##Debugging XMHF
+##Debugging uXMHF
 
 Refer to the debugging section in the original XMHF documentation (available [here](http://xmhf.sourceforge.net/doc/xmhf/doc/debugging-xmhf.md.html)).
