@@ -34,7 +34,7 @@ Below you will find our first (academic prototype) release of uSpark and uberXMH
 -- code-named "cliff-jumper" -- as a gzipped-tarball. A github code repository is coming
 soon! 
 
-[UberSpark Release 1.0 ("cliff-jumper") ](http://hypcode.org/uberspark-1.0-cliff-jumper.tar.gz.todo)
+[UberSpark Release 1.0 ("cliff-jumper") ](http://hypcode.org/uberspark-1.0-cliff-jumper.tar.gz)
 
 ## Contact and Maintainer
 Amit Vasudevan (amitvasudevan@acm.org)
