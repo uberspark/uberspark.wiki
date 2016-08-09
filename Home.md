@@ -100,6 +100,6 @@ Follow the installation instructions for XMHF (available [here](http://xmhf.sour
    
     `modulenounzip (hd0)+1                                     # should point to where grub is installed`
    
-    `modulenounzip /i5_i7_DUAL_SINIT_18.BIN                    # Intel TXT AC SINIT module`
+    `modulenounzip /4th_gen_i5_i7_SINIT_75.BIN                 # Intel TXT AC SINIT module`
 
 
